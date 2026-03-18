@@ -1,0 +1,9 @@
+---
+description: All project comments must be in English
+alwaysApply: true
+---
+
+# Code Comments
+
+- **All comments** in the codebase must be written in **English**
+- Applies to: code comments, JSDoc, TODO/FIXME notes, and documentation within source files

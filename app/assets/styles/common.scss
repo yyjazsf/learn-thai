@@ -1,0 +1,88 @@
+// Global styles - language learning site
+
+// Base
+html {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+// Page layout
+.page {
+  min-height: 100vh;
+  padding: var(--spacing-xl) var(--spacing-md);
+  background: var(--color-bg);
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+// Page title
+.page-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: var(--spacing-2xl);
+  letter-spacing: 0.02em;
+}
+
+// Thai text display
+.thai-text {
+  font-family: 'Noto Sans Thai', 'Sarabun', system-ui, sans-serif;
+  font-size: var(--font-thai-size);
+  font-weight: 500;
+  color: var(--color-thai);
+  line-height: 1.4;
+}
+
+.thai-text--large {
+  font-size: 3.5rem;
+}
+
+// Card base
+.card {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border-light);
+  box-shadow: var(--shadow-card);
+  transition: box-shadow var(--transition-normal), transform var(--transition-normal);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+// Play button
+.play-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.play-btn:hover {
+  background: var(--color-primary-light);
+  transform: scale(1.05);
+}
+
+.play-btn:active {
+  transform: scale(0.98);
+}
+
+// Link card
+.link-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.link-card:hover {
+  color: inherit;
+}

@@ -1,0 +1,41 @@
+{
+  "common": {
+    "and": "and",
+    "middle": "Middle Consonant",
+    "g-ch": "Consonant and Vowel",
+    "vowel": "Vowel",
+    "special": "Special Vowel",
+    "tone": "Consonant Tone",
+    "consonant": "Consonant",
+    "high": "High Consonant",
+    "low": "Low Consonant",
+    "mix": "Mixed Vowel",
+    "back": "Back",
+    "relatedWords": "Related Words",
+    "comingSoon": "Stroke demo and handwriting coming soon",
+    "notFound": "Letter not found"
+  },
+  "words": {
+    "chicken": "Chicken",
+    "plate": "Plate",
+    "child": "Child",
+    "turtle": "Turtle",
+    "leaf": "Leaf",
+    "fish": "Fish",
+    "water": "Water",
+    "nine": "Nine",
+    "eat": "Eat",
+    "good": "Good",
+    "drink": "Drink",
+    "eye": "Eye",
+    "only": "Only",
+    "up": "Up",
+    "home": "Home",
+    "year": "Year",
+    "from": "From",
+    "screen": "Screen",
+    "mouth": "Mouth",
+    "uncle": "Uncle/Aunt",
+    "out": "Out"
+  }
+}

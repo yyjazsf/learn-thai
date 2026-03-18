@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "home": "首页"
+  },
+  "common": {
+    "and": "和",
+    "vowel": "单元音",
+    "sp": "特殊元音",
+    "tone": "声调",
+    "consonant": "辅音",
+    "middle": "中辅音",
+    "high": "高辅音",
+    "low": "低辅音",
+    "mix": "混合元音",
+    "back": "返回",
+    "relatedWords": "相关词汇",
+    "comingSoon": "笔画演示与手写练习即将上线",
+    "notFound": "未找到该字母"
+  },
+  "words": {
+    "chicken": "鸡",
+    "plate": "盘子",
+    "child": "小孩",
+    "turtle": "乌龟",
+    "leaf": "叶子",
+    "fish": "鱼",
+    "water": "水盆",
+    "nine": "九",
+    "eat": "吃",
+    "good": "好",
+    "drink": "喝",
+    "eye": "眼睛",
+    "only": "只/个",
+    "up": "上",
+    "home": "家",
+    "year": "年",
+    "from": "从",
+    "screen": "屏幕",
+    "mouth": "嘴",
+    "uncle": "叔叔/阿姨",
+    "out": "出"
+  }
+}

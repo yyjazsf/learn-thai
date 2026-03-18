@@ -1,0 +1,9 @@
+---
+description: Do not start local dev server without user permission
+alwaysApply: true
+---
+
+# Local Server
+
+- **Never** run `pnpm dev`, `npm run dev`, or any command that starts a local dev server without explicit user permission
+- To verify the project runs, prompt the user to run the start command themselves
